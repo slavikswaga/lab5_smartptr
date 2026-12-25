@@ -3,7 +3,7 @@ name: 'lab5_smartptr'
 on:
   push:
     branches:
-      - main
+      - master
 
 jobs:
   build-ubuntu:
