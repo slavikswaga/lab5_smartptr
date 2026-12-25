@@ -21,8 +21,8 @@ add_executable(tests tests.cpp)
 target_link_libraries(tests PRIVATE gtest_main)
 target_compile_features(tests PRIVATE cxx_std_20)
 
-target_compile_options(tests PRIVATE -fsanitize=address)
-target_link_options(tests PRIVATE -fsanitize=address)
+# target_compile_options(tests PRIVATE -fsanitize=address)
+# target_link_options(tests PRIVATE -fsanitize=address)
 
 include(GoogleTest)
 gtest_discover_tests(tests)

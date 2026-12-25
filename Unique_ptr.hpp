@@ -1,9 +1,12 @@
 #pragma once
 #include <memory>
 
+template<typename D, typename T>
+concept DeleterFor = std::invocable<D&, T*> && std::copyable<D>;
+
 template<
     typename T,
-    typename Deleter = std::default_delete<T>
+    DeleterFor<T> Deleter = std::default_delete<T>
 >
 class Unique_ptr{
     private:
@@ -19,7 +22,8 @@ class Unique_ptr{
         Unique_ptr(const Unique_ptr&) = delete;
         Unique_ptr& operator=(const Unique_ptr&) = delete;
 
-        Unique_ptr(Unique_ptr&& other) noexcept : ptr_(other.ptr_), deleter_(std::move(other.deleter_)){
+        Unique_ptr(Unique_ptr&& other) noexcept : ptr_(other.ptr_),
+        deleter_(std::move(other.deleter_)){
             other.ptr_ = nullptr;
         }
 
