@@ -1,0 +1,38 @@
+[
+{
+  "directory": "C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -g -o CMakeFiles\\lab5_smartptr.dir\\main.cpp.obj -c C:\\Users\\user\\Desktop\\dev_sem3\\lab5_smartptr\\main.cpp",
+  "file": "C:/Users/user/Desktop/dev_sem3/lab5_smartptr/main.cpp",
+  "output": "C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/CMakeFiles/lab5_smartptr.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -isystem C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-src/googletest/include -isystem C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-src/googletest -g -std=gnu++20 -fsanitize=address -o CMakeFiles\\tests.dir\\tests.cpp.obj -c C:\\Users\\user\\Desktop\\dev_sem3\\lab5_smartptr\\tests.cpp",
+  "file": "C:/Users/user/Desktop/dev_sem3/lab5_smartptr/tests.cpp",
+  "output": "C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/CMakeFiles/tests.dir/tests.cpp.obj"
+},
+{
+  "directory": "C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-src/googlemock/include -IC:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-src/googlemock -isystem C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-src/googletest/include -isystem C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-src/googletest -g -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o _deps\\googletest-build\\googlemock\\CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj -c C:\\Users\\user\\Desktop\\dev_sem3\\lab5_smartptr\\build\\_deps\\googletest-src\\googlemock\\src\\gmock-all.cc",
+  "file": "C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj"
+},
+{
+  "directory": "C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -isystem C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-src/googlemock/include -isystem C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-src/googlemock -isystem C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-src/googletest/include -isystem C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-src/googletest -g -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o _deps\\googletest-build\\googlemock\\CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj -c C:\\Users\\user\\Desktop\\dev_sem3\\lab5_smartptr\\build\\_deps\\googletest-src\\googlemock\\src\\gmock_main.cc",
+  "file": "C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj"
+},
+{
+  "directory": "C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-src/googletest/include -IC:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-src/googletest -g -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o _deps\\googletest-build\\googletest\\CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj -c C:\\Users\\user\\Desktop\\dev_sem3\\lab5_smartptr\\build\\_deps\\googletest-src\\googletest\\src\\gtest-all.cc",
+  "file": "C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj"
+},
+{
+  "directory": "C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -isystem C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-src/googletest/include -isystem C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-src/googletest -g -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o _deps\\googletest-build\\googletest\\CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj -c C:\\Users\\user\\Desktop\\dev_sem3\\lab5_smartptr\\build\\_deps\\googletest-src\\googletest\\src\\gtest_main.cc",
+  "file": "C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj"
+}
+]

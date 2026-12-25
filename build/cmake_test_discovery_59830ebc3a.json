@@ -1,0 +1,87 @@
+{
+  "tests": 15,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "unique_ptr",
+      "tests": 15,
+      "testsuite": [
+        {
+          "name": "constructor_without_ptr",
+          "file": "C:\/Users\/user\/Desktop\/dev_sem3\/lab5_smartptr\/tests.cpp",
+          "line": 14
+        },
+        {
+          "name": "constructor_with_ptr",
+          "file": "C:\/Users\/user\/Desktop\/dev_sem3\/lab5_smartptr\/tests.cpp",
+          "line": 20
+        },
+        {
+          "name": "destroy_on_scope_exit",
+          "file": "C:\/Users\/user\/Desktop\/dev_sem3\/lab5_smartptr\/tests.cpp",
+          "line": 25
+        },
+        {
+          "name": "copy_constructors",
+          "file": "C:\/Users\/user\/Desktop\/dev_sem3\/lab5_smartptr\/tests.cpp",
+          "line": 34
+        },
+        {
+          "name": "move",
+          "file": "C:\/Users\/user\/Desktop\/dev_sem3\/lab5_smartptr\/tests.cpp",
+          "line": 40
+        },
+        {
+          "name": "get_test",
+          "file": "C:\/Users\/user\/Desktop\/dev_sem3\/lab5_smartptr\/tests.cpp",
+          "line": 51
+        },
+        {
+          "name": "release_test",
+          "file": "C:\/Users\/user\/Desktop\/dev_sem3\/lab5_smartptr\/tests.cpp",
+          "line": 58
+        },
+        {
+          "name": "reset_test1",
+          "file": "C:\/Users\/user\/Desktop\/dev_sem3\/lab5_smartptr\/tests.cpp",
+          "line": 69
+        },
+        {
+          "name": "reset_test2",
+          "file": "C:\/Users\/user\/Desktop\/dev_sem3\/lab5_smartptr\/tests.cpp",
+          "line": 80
+        },
+        {
+          "name": "swap_test",
+          "file": "C:\/Users\/user\/Desktop\/dev_sem3\/lab5_smartptr\/tests.cpp",
+          "line": 91
+        },
+        {
+          "name": "bool_test1",
+          "file": "C:\/Users\/user\/Desktop\/dev_sem3\/lab5_smartptr\/tests.cpp",
+          "line": 106
+        },
+        {
+          "name": "bool_test2",
+          "file": "C:\/Users\/user\/Desktop\/dev_sem3\/lab5_smartptr\/tests.cpp",
+          "line": 112
+        },
+        {
+          "name": "test_operator",
+          "file": "C:\/Users\/user\/Desktop\/dev_sem3\/lab5_smartptr\/tests.cpp",
+          "line": 118
+        },
+        {
+          "name": "arrow_test",
+          "file": "C:\/Users\/user\/Desktop\/dev_sem3\/lab5_smartptr\/tests.cpp",
+          "line": 125
+        },
+        {
+          "name": "throw_test",
+          "file": "C:\/Users\/user\/Desktop\/dev_sem3\/lab5_smartptr\/tests.cpp",
+          "line": 132
+        }
+      ]
+    }
+  ]
+}

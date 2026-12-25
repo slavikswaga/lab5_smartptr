@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/tests[1]_tests.cmake")
+  include("C:/Users/user/Desktop/dev_sem3/lab5_smartptr/build/tests[1]_tests.cmake")
+else()
+  add_test(tests_NOT_BUILT tests_NOT_BUILT)
+endif()
