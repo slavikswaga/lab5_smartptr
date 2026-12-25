@@ -27,7 +27,7 @@ target_link_options(tests PRIVATE -fsanitize=address)
 include(GoogleTest)
 gtest_discover_tests(tests)
 
-include(CPack)
+
 set(CPACK_PACKAGE_NAME "lab5_smartptr")
 set(CPACK_PACKAGE_VERSION "0.1.0")
 set(CPACK_PACKAGE_VENDOR "slavik")
@@ -39,3 +39,5 @@ if(DEFINED ENV{GITHUB_RUN_NUMBER})
 endif()
 
 install(TARGETS tests RUNTIME DESTINATION bin)
+
+include(CPack)
